@@ -1,0 +1,33 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+
+# BACKEND
+/noir-backend/node_modules
+/noir-backend/build
+/noir-backend/dist
+
+# FRONTEND
+/noir-frontend/node_modules
+/noir-frontend/build
+/noir-frontend/dist
+
+
+# Node.js
+/.pnp
+.pnp.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+/coverage
+
+# Misc
+.DS_Store
+*.log
